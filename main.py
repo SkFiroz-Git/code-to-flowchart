@@ -115,7 +115,7 @@ def generate_flowchart():
     except Exception as e:
         messagebox.showerror("Error", f"Something went wrong: {e}")
 
-# Create GUI window
+# Create GUI Window
 root = tk.Tk()
 root.title("Code-to-Flowchart Visualizer")
 root.geometry("600x400")
