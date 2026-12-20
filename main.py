@@ -6,7 +6,7 @@ from graphviz import Digraph
 class FlowchartVisitor(ast.NodeVisitor):
     def _init_(self):
         self.dot = Digraph(comment='Flowchart', format='png')
-        self.dot.attr(rankdir='TB')  # Top to Bottom layout for nice flow
+        self.dot.attr(rankdir='TB')  # Top to Bottom layout for nice Flow
         self.node_count = 0
         self.prev = None
 
